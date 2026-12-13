@@ -1,0 +1,5 @@
+node_modules/
+# customer accounts, sessions and sign-in log: private, never commit or upload these anywhere public
+server/data/
+# email password
+server/mail.config.json

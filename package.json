@@ -1,0 +1,15 @@
+{
+  "name": "twin-sparrows-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twin Sparrows Organic Foods website, with customer sign-in and email alerts on every sign-in / new account.",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js",
+    "users": "node server/users.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "nodemailer": "^7.0.13"
+  }
+}

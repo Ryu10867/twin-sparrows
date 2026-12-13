@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sign in — Twin Sparrows Organic Foods</title>
+  <meta name="description" content="Sign in or create your Twin Sparrows Organic Foods account.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FBF5EA">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/courgette-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="auth">
+    <!-- ── left: the brand side ─────────────────────────── -->
+    <aside class="side" aria-label="Twin Sparrows Organic Foods">
+      <div class="side-glow" aria-hidden="true"></div>
+      <div class="side-mark" data-logo aria-hidden="true"></div>
+      <a class="brand" href="./" aria-label="Twin Sparrows Organic Foods — back to the shop">
+        <span class="brand-logo" data-logo></span>
+        <span class="brand-word"><b>Twin Sparrows</b><small>Organic Foods</small></span>
+      </a>
+
+      <div class="side-copy">
+        <span class="kicker">Pure for sure</span>
+        <h1>Churned every day. <em>Remembered every time.</em></h1>
+        <ul class="points">
+          <li style="--i:0">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8z"/><path d="M8.6 9.4c.3 2.4 2.6 5 5.4 5.9l1.3-1.4 2 .9"/></svg>
+            <div><b>Quicker orders</b><span>Your name and number go into every WhatsApp order for you.</span></div>
+          </li>
+          <li style="--i:1">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.6v2.2"/></svg>
+            <div><b>Kept safe</b><span>Your password is stored scrambled — not even we can read it.</span></div>
+          </li>
+          <li style="--i:2">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 3.5h9l-1 4h-7z"/><path d="M8.5 7.5C6 9 5 11.4 5 14v4.5A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V14c0-2.6-1-5-3.5-6.5"/><path d="M12 12.2c-1.4 1.7-2 2.8-2 3.6a2 2 0 0 0 4 0c0-.8-.6-1.9-2-3.6z"/></svg>
+            <div><b>Nothing to pay here</b><span>We still confirm price and delivery with you on WhatsApp.</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pour" aria-hidden="true">
+        <i class="pour-spout"></i><i class="pour-drop"></i><i class="pour-pool"></i>
+      </div>
+      <p class="side-foot">Opp. Venkataramana Temple · Electronic City, Bengaluru</p>
+    </aside>
+
+    <!-- ── right: the forms ─────────────────────────────── -->
+    <section class="main">
+      <a class="back" href="./"><i aria-hidden="true">←</i> Back to the shop</a>
+
+      <div class="card" id="card" data-view="signin">
+        <noscript><p class="notice">Please turn on JavaScript to sign in.</p></noscript>
+        <p class="notice" id="offline" hidden>Accounts aren’t switched on for this copy of the website yet. You can still order on WhatsApp from the shop.</p>
+
+        <div class="tabs" role="tablist" aria-label="Sign in or create an account">
+          <span class="tabs-pill" aria-hidden="true"></span>
+          <button type="button" role="tab" id="tab-signin" aria-controls="f-signin" aria-selected="true" data-to="signin">Sign in</button>
+          <button type="button" role="tab" id="tab-register" aria-controls="f-register" aria-selected="false" data-to="register">Create account</button>
+        </div>
+
+        <!-- sign in -->
+        <form class="form" id="f-signin" role="tabpanel" aria-labelledby="tab-signin" novalidate>
+          <header class="form-head">
+            <h2>Welcome <em>back.</em></h2>
+            <p>Sign in with the email or mobile number you joined with.</p>
+          </header>
+          <div class="field">
+            <label for="si-id">Email or mobile number</label>
+            <input id="si-id" name="id" type="text" autocomplete="username" inputmode="email" autocapitalize="off" spellcheck="false" required maxlength="254">
+            <small class="err" id="si-id-err"></small>
+          </div>
+          <div class="field">
+            <div class="label-row"><label for="si-pw">Password</label><button type="button" class="link" id="forgot">Forgot password?</button></div>
+            <div class="pw">
+              <input id="si-pw" name="password" type="password" autocomplete="current-password" required maxlength="128">
+              <button type="button" class="eye" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M4 4l16 16"/></svg></button>
+            </div>
+            <small class="err" id="si-pw-err"></small>
+          </div>
+          <div class="forgot-note" id="forgot-note" hidden>
+            Message us on WhatsApp from the number you signed up with, and we’ll set a new password for you.
+            <a id="forgot-wa" href="#" target="_blank" rel="noopener">WhatsApp us →</a>
+          </div>
+          <p class="form-error" role="alert" aria-live="assertive"></p>
+          <button class="btn btn-primary submit" type="submit"><span>Sign in</span><i aria-hidden="true">→</i></button>
+          <p class="swap">New here? <button type="button" class="link" data-to="register">Create an account</button></p>
+        </form>
+
+        <!-- create account -->
+        <form class="form" id="f-register" role="tabpanel" aria-labelledby="tab-register" novalidate hidden>
+          <header class="form-head">
+            <h2>Join the <em>family.</em></h2>
+            <p>It takes a minute — then every order carries your name and number.</p>
+          </header>
+          <div class="field">
+            <label for="re-name">Your name</label>
+            <input id="re-name" name="name" type="text" autocomplete="name" autocapitalize="words" required maxlength="60">
+            <small class="err" id="re-name-err"></small>
+          </div>
+          <div class="field">
+            <label for="re-email">Email</label>
+            <input id="re-email" name="email" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" required maxlength="254">
+            <small class="err" id="re-email-err"></small>
+          </div>
+          <div class="field">
+            <label for="re-phone">Mobile number</label>
+            <div class="tel"><span aria-hidden="true">+91</span><input id="re-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="numeric" required maxlength="14" placeholder="98765 43210"></div>
+            <small class="err" id="re-phone-err"></small>
+          </div>
+          <div class="field">
+            <label for="re-pw">Choose a password</label>
+            <div class="pw">
+              <input id="re-pw" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" aria-describedby="re-pw-hint">
+              <button type="button" class="eye" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M4 4l16 16"/></svg></button>
+            </div>
+            <div class="meter" aria-hidden="true"><i></i><i></i><i></i></div>
+            <small class="hint" id="re-pw-hint">At least 8 characters. A short sentence is easy to remember and hard to guess.</small>
+            <small class="err" id="re-pw-err"></small>
+          </div>
+          <p class="form-error" role="alert" aria-live="assertive"></p>
+          <button class="btn btn-primary submit" type="submit"><span>Create my account</span><i aria-hidden="true">→</i></button>
+          <p class="swap">Already have an account? <button type="button" class="link" data-to="signin">Sign in</button></p>
+        </form>
+
+        <!-- already signed in -->
+        <div class="me" id="me" hidden>
+          <div class="me-avatar" id="me-avatar" aria-hidden="true"></div>
+          <span class="kicker dark" id="me-kicker">You’re signed in</span>
+          <h2 id="me-name"></h2>
+          <dl class="me-list">
+            <div><dt>Email</dt><dd id="me-email"></dd></div>
+            <div><dt>Mobile</dt><dd id="me-phone"></dd></div>
+            <div><dt>Member since</dt><dd id="me-since"></dd></div>
+          </dl>
+          <a class="btn btn-primary" id="me-go" href="./"><span>Back to the shop</span><i aria-hidden="true">→</i></a>
+          <button type="button" class="btn btn-ghost" id="me-out">Sign out</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

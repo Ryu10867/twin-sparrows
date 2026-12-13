@@ -1,0 +1,12 @@
+{
+  "_help": "Copy this file to mail.config.json and fill it in. notifyTo = the inbox that gets an alert for every sign-in and new account (several: separate with commas). smtp = the account that sends them. For Gmail: turn on 2-Step Verification, create an App Password at https://myaccount.google.com/apppasswords and paste it as pass. Check it with: node server/users.js test-email",
+  "notifyTo": "you@example.com",
+  "from": "Twin Sparrows website <sender@gmail.com>",
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "secure": true,
+    "user": "sender@gmail.com",
+    "pass": ""
+  }
+}
