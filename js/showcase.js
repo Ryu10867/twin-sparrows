@@ -16,7 +16,7 @@ const FLIP = new THREE.Matrix4().makeScale(1, -1, 1);
 
 const THEME = {
   edible: {
-    bg: '#0c0805', glowA: '#4a2c10', glowB: '#140c06', floor: '#120c07', sheen: '#4a3218',
+    bg: '#110504', glowA: '#6a2114', glowB: '#1c0806', floor: '#170705', sheen: '#5e2415',
     env: { top: '#3a2e22', mid: '#100c08', bot: '#060403', box: 5, tintA: '#ffad3d', tintB: '#ffe0a0' },
     rimA: '#ffad3d', rimB: '#ffe0a0', title: ['#fff7e6', '#f0cf8c', '#a56d22'], glow: 'rgba(255,170,60,0.55)',
   },

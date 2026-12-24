@@ -32,9 +32,9 @@ function envScene(T) {
 
 export const THEMES = {
   edible: {
-    bg: '#F3E4C8', floor: '#EAD6B2', pedestal: '#FFF7EA', trim: '#C8922E', machine: '#2F6B5A',
-    hemiSky: '#fff3df', hemiGround: '#b99867', hemi: 0.75, key: 2.7, keyColor: '#fff0da', rim: 1.4, rimColor: '#ffd59a',
-    dust: '#c9922f', dustBlend: THREE.NormalBlending, dustOpacity: 0.55, exposure: 1.0,
+    bg: '#74372B', floor: '#5E2A1F', pedestal: '#F3DDBB', trim: '#E2A640', machine: '#2F6B5A',
+    hemiSky: '#fff3df', hemiGround: '#6a2a1c', hemi: 0.75, key: 2.7, keyColor: '#fff0da', rim: 1.4, rimColor: '#ffd59a',
+    dust: '#f0b850', dustBlend: THREE.AdditiveBlending, dustOpacity: 0.55, exposure: 1.0,
     envTop: '#fffaf0', envMid: '#efdcbc', envBot: '#a98a5e', envBox: 2.6, envTint: '#ffe2b0',
   },
   hair: {

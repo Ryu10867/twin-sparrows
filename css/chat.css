@@ -162,7 +162,7 @@ body.in-journey .gb-launch-txt { max-width: 0; opacity: 0; }
 .gb-mic svg, .gb-send svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 .gb-mic { background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--ink); }
 .gb-mic:hover { background: color-mix(in srgb, var(--accent) 28%, transparent); }
-.gb-mic.on { background: var(--pop); color: #fff; }
+.gb-mic.on { background: var(--pop); color: var(--on-pop); }
 .gb-ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--pop); opacity: 0; pointer-events: none; }
 .gb-mic.on .gb-ring { animation: gbRing 1.4s var(--ease) infinite; }
 .gb-send { background: linear-gradient(135deg, var(--pop-2), var(--pop)); color: var(--on-pop); }

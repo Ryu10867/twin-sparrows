@@ -329,7 +329,7 @@ function refreshCursor() {
 }
 const darkBg = (mode) => mode === 'hair'
   ? 'radial-gradient(circle closest-side, #24573a 0%, #0a1d14 45%, #030805 100%)'
-  : 'radial-gradient(circle closest-side, #6b4316 0%, #1d1208 45%, #070504 100%)';
+  : 'radial-gradient(circle closest-side, #a03a28 0%, #4a130d 45%, #150403 100%)';
 const transitionsOn = () => !SHOT && !reduced && !!showcase;
 
 /** Landing side → the bottle showcase. */
@@ -402,7 +402,7 @@ function selectMode(mode, { scroll = false, follow = true } = {}) {
   state.mode = mode;
   document.body.dataset.mode = mode;
   oil?.setTheme(mode);
-  $('meta[name="theme-color"]').content = mode === 'hair' ? '#0C1F17' : '#FBF5EA';
+  $('meta[name="theme-color"]').content = mode === 'hair' ? '#14342A' : '#76231A';
   positionPill();
   if (changed) {
     renderOptions(mode);
@@ -524,7 +524,7 @@ function fillDetail(P, { auto = false } = {}) {
         viewer = new BottleViewer($('#detail-canvas'), { preserve: SHOT });
         if (SHOT) window.__viewer = viewer;
       }
-      viewer.setProduct(P, P.mode, hair ? '#163326' : '#FBF3E3', hair ? '#21473A' : '#ffffff');
+      viewer.setProduct(P, P.mode, hair ? '#163326' : '#8A2D21', hair ? '#21473A' : '#C9803A');
       dv.querySelector('.detail-tag')?.remove();
       if (P.badge) dv.insertAdjacentHTML('beforeend', `<span class="detail-tag">${P.badge}</span>`);
       if (!dv.querySelector('.detail-pack')) dv.insertAdjacentHTML('beforeend', '<span class="detail-pack"><i></i><b></b></span><span class="detail-spin" aria-hidden="true">↻ Drag to spin</span>');
